@@ -1,0 +1,13 @@
+PRUEBAS HTTP EJECUTADAS
+PASS GET listado y compilación real de JSP en Tomcat.
+PASS POST crear y redirección posterior.
+PASS salida HTML escapada para el nombre con caracteres especiales.
+PASS documento duplicado devuelve 409.
+PASS GET edición con parámetro ID.
+PASS POST actualización.
+PASS ID inválido 400 e inexistente 404.
+PASS formulario con token inválido 403.
+PASS campos vacíos 400.
+PASS GET confirmación conserva datos.
+PASS POST eliminar y listado vacío.
+Entorno Java 21, clases para Java 17, Tomcat 10.1.62, H2 2.3.232.

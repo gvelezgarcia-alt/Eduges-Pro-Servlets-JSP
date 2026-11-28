@@ -1,0 +1,4 @@
+datos/
+temporal-tomcat/
+lib/*.jar
+*.log

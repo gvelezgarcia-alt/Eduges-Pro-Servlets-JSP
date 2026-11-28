@@ -1,0 +1,55 @@
+EDUGES PRO WEB - MÓDULO DE ESTUDIANTES
+Gisfredo Vélez García | Ficha 3186704
+Instructor Julio César Velosa Castañeda
+Evidencia GA7-220501096-AA2-EV02
+
+INICIAR EN WINDOWS
+1. Extraer todo el ZIP. Requiere Java 17 o superior.
+2. Desde esa carpeta abrir PowerShell y ejecutar:
+java "-Dfile.encoding=UTF-8" -cp "build;lib/*" co.eduges.web.Servidor
+También se incluye ejecutar.bat.
+3. Mantener la terminal abierta y entrar en el navegador a:
+http://localhost:8080/estudiantes
+4. Usar datos ficticios para registrar estudiantes, editar y eliminar.
+5. Cerrar con Ctrl+C en la terminal. Los datos permanecen en datos/eduges.mv.db.
+El puerto 8080 debe estar libre. Solo escucha en el equipo local (127.0.0.1).
+Las dependencias están incluidas. La primera vista JSP se compila al abrirla.
+Para recompilar: JDK 17 y compilar.bat. En Linux: sh ejecutar.sh.
+
+DISEÑO Y ALCANCE
+Se adapta el módulo de estudiantes de la EV01 a una interfaz web local.
+Modelo Estudiante y EstudianteDao se reutilizan para acceso JDBC.
+EstudianteServlet recibe solicitudes y delega en el DAO.
+La JSP presenta formularios, mensajes, valores dinámicos y la lista.
+Casos de uso: registrar, listar, consultar por ID, actualizar y eliminar.
+Es una práctica académica local con datos ficticios. Los roles institucionales
+del sistema completo quedan fuera del alcance de este módulo.
+
+REQUISITOS DE LA EVIDENCIA
+Formularios HTML: WEB-INF/vistas/estudiantes.jsp.
+GET: listar, buscar y obtener formularios de edición y confirmación.
+POST: crear, actualizar y eliminar con parámetros de formulario.
+JSP: directivas page e import, declaración de escape HTML, expresiones,
+objetos request/session y recorridos de estudiantes.
+Versionamiento: historial Git local y publicación posterior en GitHub.
+Estándares: paquetes en minúsculas, clases PascalCase, métodos camelCase,
+UTF-8, sangría de dos espacios y SQL parametrizado con cierre de recursos.
+
+TECNOLOGÍAS
+Java 17, Tomcat embebido 10.1.62, Servlet 6.0, JSP 3.1.
+H2 2.3.232 vía JDBC; ECJ 3.21.0 compila las páginas JSP.
+Se distribuyen las bibliotecas y sus avisos de licencia.
+
+ENTREGA
+PENDIENTE: publicar en GitHub y completar ENLACE_REPOSITORIO.txt.
+Después generar GisfredoVelezGarcia_AA2_EV02.zip con los archivos finales.
+
+REFERENCIAS
+https://tomcat.apache.org/tomcat-10.1-doc/
+https://h2database.com/html/features.html
+https://git-scm.com/docs
+
+Las bibliotecas se incluyen en el ZIP. Git las excluye del historial para
+reducir el tamaño. Tras clonar el repositorio, ejecutar descargar-dependencias.ps1
+en PowerShell para recuperarlas desde Maven Central. Revisar el script antes
+de ejecutarlo. El historial Git local se incluye en la carpeta .git.
